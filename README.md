@@ -1,0 +1,54 @@
+<p align="center"><b>English</b> | <a href="README.ru.md">Русский</a></p>
+
+# Living Nations
+
+**A Minecraft mod with living villages of six peoples. They work, build, marry, trade, quarrel and make peace, with you or without you.**
+
+![A German village with its square and well](images/german-square.jpg)
+
+Slavs, Maya, Chinese, Japanese, Germans and the cave-dwelling Cappadocians settle your world. Every resident has a name, a family, a trade and a temper. A village starts with a few huts and a well, and grows into a town if it has food, materials and luck.
+
+## What you will find
+
+- **Villages that look lived in.** A square with a well in the middle, better houses around it, workshops next, then the straw huts of newcomers, with fields and pens at the edge.
+- **Everything is built by hand.** Builders carry materials, put up scaffolding and lay every block themselves. Huts are later rebuilt into sturdy houses, and then into rich ones.
+- **People with character.** Hit one and they fight back; another runs and hides. They fall ill, sleep, pray, cook and raise children.
+- **Real politics.** Chiefs weigh the risk before a campaign: raid, tribute, captives, conquest, or a deal instead. Allies may join, bargain or refuse.
+- **A defence that has a chance.** Warned villages set stakes, make arrows, ask neighbours for help and think up tricks. You can bring supplies, give advice, negotiate or fight.
+- **Your place among them.** Trade with bronze, silver and gold coins, take on requests, earn respect, get a house. Build on their land without asking, and the elder will come to talk.
+- **Guarded chests.** Village chests stay locked while anyone lives there to guard them. Chests you place yourself are always yours.
+- **More to explore.** An underground city, lone houses, ruins, bandit camps, old treasure maps and a story in four acts.
+
+![A Maya town grown in the jungle](images/maya-town.jpg)
+
+![A Slavic village](images/slavic-village.jpg)
+
+![A Japanese village by the sea](images/japanese-coast.jpg)
+
+## Versions
+
+| Minecraft | Loader |
+|---|---|
+| 26.3, 1.21.11, 1.21.1 | NeoForge |
+| 1.20.1, 1.19.2, 1.18.2, 1.16.5, 1.12.2 | Forge |
+
+The current version is **0.5.0**, see the [changelog](CHANGELOG.md). The files are not published yet; a download link will appear here.
+
+## Good to know
+
+- No other mods are required. In multiplayer, both the server and every player need the mod.
+- English and Russian are included.
+- A guide book appears in your inventory in a new world. Press **J** for the journal and settings: village frequency, growth, wars, illness and performance.
+- Brutal chiefs can be switched off in the settings.
+- Dedicated servers have not been tested yet.
+- The mod is made with the help of AI (Claude).
+
+Found a bug? [Open an issue](https://github.com/MagInIimo/LivingNations/issues) and name your Minecraft version.
+
+## Support the project
+
+The mod is free. If you enjoy it, you can say thanks with any wallet from the **[donation page](DONATE.md)**. Donations unlock nothing in the game.
+
+---
+
+© MagInIimo. All rights reserved. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
