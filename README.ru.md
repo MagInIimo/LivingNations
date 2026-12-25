@@ -25,14 +25,20 @@
 
 ![Японская деревня у моря](images/japanese-coast.jpg)
 
-## Версии
+## Скачать
 
-| Minecraft | Загрузчик |
-|---|---|
-| 26.3, 1.21.11, 1.21.1 | NeoForge |
-| 1.20.1, 1.19.2, 1.18.2, 1.16.5, 1.12.2 | Forge |
+| Minecraft | Загрузчик | Файл |
+|---|---|---|
+| 26.3 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B26.3.jar) |
+| 1.21.11 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B1.21.11.jar) |
+| 1.21.1 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B1.21.1.jar) |
+| 1.20.1 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.20.1.jar) |
+| 1.19.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.19.2.jar) |
+| 1.18.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.18.2.jar) |
+| 1.16.5 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.16.5.jar) |
+| 1.12.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.12.2.jar) |
 
-Сейчас готова версия **0.5.0**, что в ней нового — в [списке изменений](CHANGELOG.md). Файлы ещё не опубликованы, ссылка на скачивание появится здесь.
+Версия **0.5.0**, что в ней нового — в [списке изменений](CHANGELOG.md). Поставь загрузчик для своей версии, положи файл в папку `mods` и запусти игру. Все выпуски лежат [здесь](https://github.com/MagInIimo/LivingNations/releases).
 
 ## Что стоит знать
 

@@ -25,14 +25,20 @@ Slavs, Maya, Chinese, Japanese, Germans and the cave-dwelling Cappadocians settl
 
 ![A Japanese village by the sea](images/japanese-coast.jpg)
 
-## Versions
+## Download
 
-| Minecraft | Loader |
-|---|---|
-| 26.3, 1.21.11, 1.21.1 | NeoForge |
-| 1.20.1, 1.19.2, 1.18.2, 1.16.5, 1.12.2 | Forge |
+| Minecraft | Loader | File |
+|---|---|---|
+| 26.3 | NeoForge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B26.3.jar) |
+| 1.21.11 | NeoForge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B1.21.11.jar) |
+| 1.21.1 | NeoForge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B1.21.1.jar) |
+| 1.20.1 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.20.1.jar) |
+| 1.19.2 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.19.2.jar) |
+| 1.18.2 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.18.2.jar) |
+| 1.16.5 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.16.5.jar) |
+| 1.12.2 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.12.2.jar) |
 
-The current version is **0.5.0**, see the [changelog](CHANGELOG.md). The files are not published yet; a download link will appear here.
+Version **0.5.0**, see the [changelog](CHANGELOG.md). Install the loader for your version, put the file into the `mods` folder and start the game. All versions are on the [releases page](https://github.com/MagInIimo/LivingNations/releases).
 
 ## Good to know
 
