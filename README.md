@@ -12,12 +12,19 @@ Slavs, Maya, Chinese, Japanese, Germans and the cave-dwelling Cappadocians settl
 
 - **Villages that look lived in.** A square with a well in the middle, better houses around it, workshops next, then the straw huts of newcomers, with fields and pens at the edge.
 - **Everything is built by hand.** Builders carry materials, put up scaffolding and lay every block themselves. Huts are later rebuilt into sturdy houses, and then into rich ones.
-- **People with character.** Hit one and they fight back; another runs and hides. They fall ill, sleep, pray, cook and raise children.
+- **People with character.** Hit one and they fight back; another runs and hides. They fall ill, sleep, pray, cook and raise children. In their free time they stroll, fish, garden, visit friends and talk about what is really going on.
+- **They notice trouble.** A fire brings a bucket brigade, a lit fuse sends them running, and raiders bring out the militia.
+- **Gifts that matter.** Give anything from your inventory. A better sword or helmet is put on at once, a pickaxe goes to the miner.
+- **A live village map.** The elder draws it: houses, building sites, people and enemies from above, as they are right now.
 - **Real politics.** Chiefs weigh the risk before a campaign: raid, tribute, captives, conquest, or a deal instead. Allies may join, bargain or refuse.
 - **A defence that has a chance.** Warned villages set stakes, make arrows, ask neighbours for help and think up tricks. You can bring supplies, give advice, negotiate or fight.
-- **Your place among them.** Trade with bronze, silver and gold coins, take on requests, earn respect, get a house. Build on their land without asking, and the elder will come to talk.
+- **Your place among them.** Trade with bronze, silver and gold coins, take on requests, order buildings, earn respect, get a house. Build on their land without asking, and the elder will come to talk.
 - **Guarded chests.** Village chests stay locked while anyone lives there to guard them. Chests you place yourself are always yours.
 - **More to explore.** An underground city, lone houses, ruins, bandit camps, old treasure maps and a story in four acts.
+
+![A live map of a German village](images/village-map.jpg)
+
+![Villagers putting out a fire with buckets](images/bucket-brigade.jpg)
 
 ![A Maya town grown in the jungle](images/maya-town.jpg)
 
@@ -29,16 +36,16 @@ Slavs, Maya, Chinese, Japanese, Germans and the cave-dwelling Cappadocians settl
 
 | Minecraft | Loader | File |
 |---|---|---|
-| 26.3 | NeoForge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B26.3.jar) |
-| 1.21.11 | NeoForge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B1.21.11.jar) |
-| 1.21.1 | NeoForge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B1.21.1.jar) |
-| 1.20.1 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.20.1.jar) |
-| 1.19.2 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.19.2.jar) |
-| 1.18.2 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.18.2.jar) |
-| 1.16.5 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.16.5.jar) |
-| 1.12.2 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.12.2.jar) |
+| 26.3 | NeoForge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-neoforge-0.6.0%2B26.3.jar) |
+| 1.21.11 | NeoForge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-neoforge-0.6.0%2B1.21.11.jar) |
+| 1.21.1 | NeoForge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-neoforge-0.6.0%2B1.21.1.jar) |
+| 1.20.1 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.20.1.jar) |
+| 1.19.2 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.19.2.jar) |
+| 1.18.2 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.18.2.jar) |
+| 1.16.5 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.16.5.jar) |
+| 1.12.2 | Forge | [Download](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.12.2.jar) |
 
-Version **0.5.0**, see the [changelog](CHANGELOG.md). Install the loader for your version, put the file into the `mods` folder and start the game. All versions are on the [releases page](https://github.com/MagInIimo/LivingNations/releases).
+Version **0.6.0**, see the [changelog](CHANGELOG.md). Install the loader for your version, put the file into the `mods` folder and start the game. All versions are on the [releases page](https://github.com/MagInIimo/LivingNations/releases).
 
 ## Good to know
 

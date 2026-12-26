@@ -12,12 +12,19 @@
 
 - **Деревни как настоящие.** Посередине площадь с колодцем, у неё дома побогаче, за ними мастерские, дальше соломенные хижины, а поля и загоны на самом краю.
 - **Стройка руками.** Жители носят материалы, ставят леса и кладут каждый блок сами. Со временем хижину перестраивают в крепкий дом, а потом в богатый.
-- **Характеры.** Ударишь одного — получишь сдачи, другой убежит и спрячется. Жители болеют, спят, молятся, готовят и растят детей.
+- **Характеры.** Ударишь одного — получишь сдачи, другой убежит и спрячется. Жители болеют, спят, молятся, готовят и растят детей. В свободный час гуляют, удят рыбу, копаются в огороде, ходят в гости и говорят о том, что происходит на самом деле.
+- **Беду замечают.** На пожар бегут с вёдрами, от зажжённого фитиля прочь, а на разбойников поднимают ополчение.
+- **Подарки идут в дело.** Дарить можно любую вещь из сумки. Меч или шлем получше сразу наденут, а кирка достанется горняку.
+- **Живая карта деревни.** Её рисует староста: дома, стройки, люди и враги сверху, как есть прямо сейчас.
 - **Войны с расчётом.** Вождь решает, стоит ли поход того: ограбить, взять дань, увести людей, подчинить или договориться. Союзник может пойти с ним, поторговаться или отказать.
 - **У защиты есть шанс.** Деревня ставит колья, делает стрелы, зовёт соседей и придумывает хитрости. Можно принести материалы, дать совет, договориться или встать в строй.
-- **Твоё место среди них.** Торгуй за бронзовые, серебряные и золотые монеты, бери поручения, заслужи уважение и собственный дом. Построишься без спросу — староста придёт поговорить.
+- **Твоё место среди них.** Торгуй за бронзовые, серебряные и золотые монеты, бери поручения, заказывай постройки, заслужи уважение и собственный дом. Построишься без спросу — староста придёт поговорить.
 - **Сундуки под присмотром.** Пока в деревне кто-то живёт, чужому их не открыть. Свои сундуки всегда твои.
 - **Есть что искать.** Подземный город, одинокие дома, развалины, станы разбойников, старые карты кладов и сюжет в четырёх актах.
+
+![Живая карта деревни германцев](images/village-map.jpg)
+
+![Жители тушат пожар вёдрами](images/bucket-brigade.jpg)
 
 ![Город майя в джунглях](images/maya-town.jpg)
 
@@ -29,16 +36,16 @@
 
 | Minecraft | Загрузчик | Файл |
 |---|---|---|
-| 26.3 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B26.3.jar) |
-| 1.21.11 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B1.21.11.jar) |
-| 1.21.1 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-neoforge-0.5.0%2B1.21.1.jar) |
-| 1.20.1 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.20.1.jar) |
-| 1.19.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.19.2.jar) |
-| 1.18.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.18.2.jar) |
-| 1.16.5 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.16.5.jar) |
-| 1.12.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.5.0/livingnations-forge-0.5.0%2B1.12.2.jar) |
+| 26.3 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-neoforge-0.6.0%2B26.3.jar) |
+| 1.21.11 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-neoforge-0.6.0%2B1.21.11.jar) |
+| 1.21.1 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-neoforge-0.6.0%2B1.21.1.jar) |
+| 1.20.1 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.20.1.jar) |
+| 1.19.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.19.2.jar) |
+| 1.18.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.18.2.jar) |
+| 1.16.5 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.16.5.jar) |
+| 1.12.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.12.2.jar) |
 
-Версия **0.5.0**, что в ней нового — в [списке изменений](CHANGELOG.md). Поставь загрузчик для своей версии, положи файл в папку `mods` и запусти игру. Все выпуски лежат [здесь](https://github.com/MagInIimo/LivingNations/releases).
+Версия **0.6.0**, что в ней нового — в [списке изменений](CHANGELOG.md). Поставь загрузчик для своей версии, положи файл в папку `mods` и запусти игру. Все выпуски лежат [здесь](https://github.com/MagInIimo/LivingNations/releases).
 
 ## Что стоит знать
 
