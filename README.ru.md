@@ -20,11 +20,20 @@
 - **У защиты есть шанс.** Деревня ставит колья, делает стрелы, зовёт соседей и придумывает хитрости. Можно принести материалы, дать совет, договориться или встать в строй.
 - **Твоё место среди них.** Торгуй за бронзовые, серебряные и золотые монеты, бери поручения, заказывай постройки, заслужи уважение и собственный дом. Построишься без спросу — староста придёт поговорить.
 - **Сундуки под присмотром.** Пока в деревне кто-то живёт, чужому их не открыть. Свои сундуки всегда твои.
-- **Есть что искать.** Подземный город, одинокие дома, развалины, станы разбойников, старые карты кладов и сюжет в четырёх актах.
+- **Закон и темница.** Люди дерутся, воруют, а изредка и убивают, каждый по своему нраву. Староста прощает, сажает под замок или выгоняет, а родня несёт выкуп.
+- **Собаки и кошки.** У них есть хозяева и клички, они ходят с людьми на работу и лают на врагов.
+- **Снег, пустыня и вода.** Дома и одежда подходят к земле, а широкие реки отряды переходят на лодках.
+- **Есть что искать.** Вымершие деревни в паутине и лианах, подземный город, одинокие дома, развалины, станы разбойников, старые карты кладов и сюжет в четырёх актах.
 
 ![Живая карта деревни германцев](images/village-map.jpg)
 
 ![Жители тушат пожар вёдрами](images/bucket-brigade.jpg)
+
+![Брошенный дом в паутине и лианах](images/abandoned-house.jpg)
+
+![Переселенцы переходят реку на лодках и плотах](images/river-crossing.jpg)
+
+![Домашняя кошка](images/house-cat.jpg)
 
 ![Город майя в джунглях](images/maya-town.jpg)
 
@@ -36,16 +45,16 @@
 
 | Minecraft | Загрузчик | Файл |
 |---|---|---|
-| 26.3 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-neoforge-0.6.0%2B26.3.jar) |
-| 1.21.11 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-neoforge-0.6.0%2B1.21.11.jar) |
-| 1.21.1 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-neoforge-0.6.0%2B1.21.1.jar) |
-| 1.20.1 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.20.1.jar) |
-| 1.19.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.19.2.jar) |
-| 1.18.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.18.2.jar) |
-| 1.16.5 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.16.5.jar) |
-| 1.12.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.6.0/livingnations-forge-0.6.0%2B1.12.2.jar) |
+| 26.3 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.7.0/livingnations-neoforge-0.7.0%2B26.3.jar) |
+| 1.21.11 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.7.0/livingnations-neoforge-0.7.0%2B1.21.11.jar) |
+| 1.21.1 | NeoForge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.7.0/livingnations-neoforge-0.7.0%2B1.21.1.jar) |
+| 1.20.1 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.7.0/livingnations-forge-0.7.0%2B1.20.1.jar) |
+| 1.19.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.7.0/livingnations-forge-0.7.0%2B1.19.2.jar) |
+| 1.18.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.7.0/livingnations-forge-0.7.0%2B1.18.2.jar) |
+| 1.16.5 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.7.0/livingnations-forge-0.7.0%2B1.16.5.jar) |
+| 1.12.2 | Forge | [Скачать](https://github.com/MagInIimo/LivingNations/releases/download/v0.7.0/livingnations-forge-0.7.0%2B1.12.2.jar) |
 
-Версия **0.6.0**, что в ней нового — в [списке изменений](CHANGELOG.md). Поставь загрузчик для своей версии, положи файл в папку `mods` и запусти игру. Все выпуски лежат [здесь](https://github.com/MagInIimo/LivingNations/releases).
+Версия **0.7.0**, что в ней нового — в [списке изменений](CHANGELOG.md). Поставь загрузчик для своей версии, положи файл в папку `mods` и запусти игру. Все выпуски лежат [здесь](https://github.com/MagInIimo/LivingNations/releases).
 
 ## Что стоит знать
 

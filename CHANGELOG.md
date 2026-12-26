@@ -1,3 +1,65 @@
+# Living Nations 0.7.0
+
+**New**
+- **Abandoned places.** Empty houses and whole dead villages, overgrown with cobwebs, vines, leaves and moss, with holes in the roofs. Their chests are open to you. Lone houses where a family lives are still guarded: the chest stays locked while an adult is alive.
+- **Crime and justice.** People brawl, steal and, rarely, kill. It depends on temper, greed, hunger and old quarrels. A thief may be caught at once, or the village looks for the guilty one, and you can help. A mild chief forgives or reconciles, a strict one jails or exiles. The family visits and may pay the bail, and so can you.
+- **Dogs and cats.** Families keep them and give them names. A dog follows its owner, plays with children and barks at enemies. A cat sleeps indoors. The Maya keep dogs only.
+- **Things on the ground.** Drop bread and someone hungry picks it up. Drop a sword and they ask whose it is. An honest person returns it, a greedy one asks for coins.
+- **A death away from home.** If a traveller dies in someone else's village, their own village may blame it: compensation, a grudge or war. You can speak up.
+- **Boats.** Parties cross wide water in boats, and carts go on rafts. On ice they walk.
+- **Events.** Bandits raid a house at the edge of the village, a child gets lost outside the village, a family invites you to dinner.
+
+**Snow and desert**
+- Villages in the snow wear sheepskin coats and felt boots and build of dark spruce and stone. In the desert they wear light clothes and head wraps and build of sandstone.
+- On the border of two biomes each house follows the ground it stands on, and so do the clothes of those who live there.
+- Wardrobes by the beds. Before sleep people change into nightshirts.
+
+**Fixes**
+- Carts tilt with the ground and no longer hang in the air on slopes.
+- Many new outfits, so people look less alike.
+- A rebuilt house no longer removes a block you placed next to a bed.
+- A witch or a raider in a cave under the village no longer raises the alarm.
+
+**Known small issues**
+- A travelling party in boats goes straight along its route and does not look for a narrower crossing.
+- Tall hats and hair can show through a helmet you gave.
+- Dedicated servers have not been tested yet.
+
+Worlds from earlier versions open in 0.7.0. Keep a backup. Houses that already stand keep their old look until they are rebuilt.
+
+---
+
+# Living Nations 0.7.0 (по-русски)
+
+**Новое**
+- **Брошенные места.** Пустые дома и целые вымершие деревни: паутина, лианы, листва, мох, дырявые крыши. Сундуки там можно забирать. Одинокие дома, где живёт семья, по-прежнему под присмотром: сундук закрыт, пока жив хоть один взрослый.
+- **Преступления и суд.** Люди дерутся, воруют, а изредка и убивают. Решают нрав, жадность, голод и старые обиды. Вора ловят сразу или ищут всей деревней, и ты можешь помочь. Мягкий староста простит или помирит, строгий посадит в темницу или выгонит. Родня навещает узника и может внести выкуп, ты тоже.
+- **Собаки и кошки.** Живут в семьях, у каждой есть кличка. Собака ходит за хозяином, играет с детьми и лает на врагов. Кошка спит в доме. У майя только собаки.
+- **Вещи на земле.** Бросишь хлеб, его подберёт кто-нибудь голодный. Бросишь меч, тебя спросят, чей он. Честный вернёт находку по первому слову, жадный попросит монет.
+- **Смерть вдали от дома.** Если в чужой деревне погиб путник, его земляки могут обвинить хозяев: дойдёт до виры, обиды или войны. Тебя выслушают.
+- **Лодки.** Широкую воду отряды переходят на лодках, а повозки на плотах. По льду идут пешком.
+- **Случаи.** Разбойники ночью лезут в дом на краю деревни, ребёнок заблудился за околицей, соседи зовут на ужин.
+
+**Снег и пустыня**
+- В снегах носят тулупы и валенки, а дома ставят из тёмной ели и камня. В пустыне одежда лёгкая, на голове платок, а дома из песчаника.
+- На границе двух биомов каждый дом строят по той земле, на которой он стоит. Одеваются его жители так же.
+- У кроватей стоят шкафы. Перед сном жители переодеваются в ночные рубахи.
+
+**Исправлено**
+- Повозка наклоняется вместе с землёй и больше не висит в воздухе на склоне.
+- Много новых нарядов, жители меньше похожи друг на друга.
+- Перестройка дома не сносит твой блок у кровати.
+- Ведьма или разбойник в пещере под деревней больше не поднимают набат.
+
+**Известные мелочи**
+- Отряд на лодках плывёт прямо по своему пути и не ищет, где вода уже.
+- Высокие шапки и причёски иногда видны сквозь подаренный шлем.
+- Выделенный сервер ещё не проверен.
+
+Миры из прежних версий открываются. Перед обновлением сделай копию мира. Уже построенные дома выглядят по-старому, пока их не перестроят.
+
+---
+
 # Living Nations 0.6.0
 
 **New**
